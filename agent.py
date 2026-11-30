@@ -176,20 +176,42 @@ def parse_card_title(title):
     return {'title': t, 'brand': brand or '', 'condition': cond, 'size': size or '', 'price': num(price), 'total': num(total)}
 
 class _CatalogParser(HTMLParser):
+    """Liest Katalog-Karten. Robust gegen Umbauten: der Text „Titel, Marke: …, Zustand: …, Größe: …, Preis“ steht
+    (Stand 11/2026) im title eines Elements im Link, früher direkt am Link – und immer auch im alt-Text des Bildes."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.items, self.imgs = {}, {}
+        self.items, self.imgs, self.cur, self.in_a = {}, {}, None, None
+    def _set_title(self, iid, t):
+        if iid and t and '€' in t and not self.items.setdefault(iid, {'href': '', 'title': ''})['title']:
+            self.items[iid]['title'] = t
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         tid = a.get('data-testid') or ''
-        m = re.match(r'product-item-id-(\d+)--(overlay-link|image--img)$', tid)
-        if not m:
+        m = re.match(r'product-item-id-(\d+)(?:--(overlay-link|image--img|image))?$', tid)
+        if m:
+            iid, kind = m.groups()
+            self.cur = iid
+            if kind == 'overlay-link' and tag == 'a':
+                self.items.setdefault(iid, {'href': '', 'title': ''})['href'] = a.get('href', '')
+                self.in_a = iid
+                self._set_title(iid, a.get('title', ''))
+            elif kind == 'image--img' and tag == 'img':
+                self.imgs.setdefault(iid, a.get('src', ''))
+                self._set_title(iid, a.get('alt', ''))
             return
-        iid, kind = m.groups()
-        if kind == 'overlay-link' and tag == 'a':
-            self.items[iid] = {'href': a.get('href', ''), 'title': a.get('title', '')}
-        elif kind == 'image--img' and tag == 'img':
-            self.imgs[iid] = a.get('src', '')
+        if tag == 'img' and self.cur and self.cur not in self.imgs and 'vinted.net' in (a.get('src') or ''):
+            self.imgs[self.cur] = a.get('src', '')
+            self._set_title(self.cur, a.get('alt', ''))
+        if tag == 'a' and self.cur and re.match(r'/items/\d+', a.get('href') or '') and \
+                not self.items.get(self.cur, {}).get('href'):
+            self.items.setdefault(self.cur, {'href': '', 'title': ''})['href'] = a.get('href', '')
+            self.in_a = self.cur
+            self._set_title(self.cur, a.get('title', ''))
+        elif self.in_a and a.get('title'):
+            self._set_title(self.in_a, a.get('title'))
+    def handle_endtag(self, tag):
+        if tag == 'a':
+            self.in_a = None
 
 def parse_catalog(page):
     p = _CatalogParser(); p.feed(page)
@@ -198,7 +220,7 @@ def parse_catalog(page):
         info = parse_card_title(d['title'])
         if not info or info['price'] is None:
             continue
-        href = d['href'].split('?')[0]
+        href = (d['href'] or f'/items/{iid}').split('?')[0]
         out.append({'id': iid, 'url': urllib.parse.urljoin(BASE, href), 'thumb': p.imgs.get(iid, ''), **info})
     return out
 
