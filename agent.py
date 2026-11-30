@@ -1163,7 +1163,19 @@ def run_learned(w, state, settings, seen, first_done, profs):
                     log(f"Bildprüfung ok {it['id']} ({vs}: {why})")
                     vis = f' · Bild {vs} %' + (f' ({esc(why)})' if why else '')
             except Exception as e:
-                log('Bildprüfung fehlgeschlagen:', str(e)[:200]); continue
+                log('Bildprüfung fehlgeschlagen:', str(e)[:200])
+                if re.search(r'Claude-API (401|403)', str(e)) or 'credit balance' in str(e).lower():
+                    # Schlüssel ungültig / kein Guthaben: Anzeige nicht verbrauchen, Lauf beenden, einmal pro Tag melden
+                    seen.discard(key(it['id']))
+                    v = state['vision']; today = datetime.now(TZ).strftime('%Y-%m-%d')
+                    if v.get('key_alert') != today:
+                        v['key_alert'] = today
+                        why = 'kein Guthaben mehr' if 'credit' in str(e).lower() else 'der Schlüssel ist ungültig oder gelöscht'
+                        send(f"🔑 Bildprüfung geht nicht: {why}. „{esc(w['name'])}“ meldet so lange nichts.\n"
+                             'Neuen Schlüssel auf console.anthropic.com → API Keys erstellen und im GitHub-Repo unter '
+                             'Settings → Secrets → Actions als ANTHROPIC_API_KEY eintragen.')
+                    break
+                continue
         elif rescue:
             continue                                   # ohne Bildprüfung keine Rettung über das Bild
         extra = f"🧠 passt zu {round(res['score'] * 100)} %{vis}"

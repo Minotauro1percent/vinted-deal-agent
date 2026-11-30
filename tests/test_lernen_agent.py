@@ -217,4 +217,16 @@ check('/items/124' in caps, 'Passender Pulli ohne Ausschluss gemeldet')
 check(avoid_seen and 'V-Ausschnitt' in avoid_seen[-1], 'Bildprüfung bekommt die Ausschlüsse mit')
 check(negs_seen and negs_seen[-1], '👎-Bilder gehen an die Bildprüfung')
 
+# 9) Ungültiger API-Schlüssel: Hinweis, nichts verbrauchen
+def bad_key(*a, **k):
+    raise RuntimeError('Claude-API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"}}')
+learn.vision_score = bad_key
+item('130', 'Ralph Lauren Cable Knit Pullover grau', 'Ralph Lauren', 'M', 'Sehr gut', 15, 'Grau', 'Herren Strickpullover', 'cable knit')
+CATALOG_IDS[:] = ['130']
+s = run()
+check(any('Schlüssel ist ungültig' in m for m in texts()), 'Ungültiger API-Schlüssel → Hinweis in Telegram')
+check('rl-zopf|130' not in s['seen'], 'Anzeige bleibt für später (nicht verbraucht)')
+s = run()
+check(not any('Schlüssel' in m for m in texts()), 'Hinweis nur einmal pro Tag')
+
 print('\nALLE LERN-AGENT-TESTS BESTANDEN' if ok else '\nES GIBT FEHLER'); sys.exit(0 if ok else 1)
