@@ -1,2 +1,12 @@
-2026-12-01 13:52:26 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 13:52:26 UTC Keine Suche fällig
+2026-12-01 13:56:39 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 13:56:39 UTC Suche „Xiaomi 17“
+2026-12-01 13:56:45 UTC Xiaomi 17: 2 neue Kandidaten
+2026-12-01 13:56:45 UTC Suche „RalphLauren“
+2026-12-01 13:56:52 UTC RalphLauren: 27 neu, 10 in der Vorauswahl (Schwelle 0.50), 4 per Lernmodell aussortiert, Bild-Budget 12
+2026-12-01 13:56:59 UTC Bildprüfung ok 11045910441 (92: Roter Zopfstrick, Rundhals, kleines Logo, Erwachsenenschnitt, keine Mängel sicht)
+2026-12-01 13:57:05 UTC Bildprüfung 11045869053: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 13:57:12 UTC Bildprüfung 11045932686: unlesbare Antwort: {"merkmal": "Zopfmuster-Strick", "hat_merkmal": false, "score":  (stop=max_tokens)
+2026-12-01 13:57:22 UTC Bildprüfung 11045910063: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 13:57:25 UTC Suche „Juicy Couture“
+2026-12-01 13:57:25 UTC Juicy Couture: noch keine Beispiele
+2026-12-01 13:57:25 UTC Suche fertig: 1 neue Deals (3 Suchen)
