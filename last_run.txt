@@ -1,10 +1,2 @@
-2026-12-01 11:05:08 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 11:05:08 UTC Suche „RalphLauren“
-2026-12-01 11:05:17 UTC RalphLauren: 19 neu, 9 in der Vorauswahl (Schwelle 0.50), 4 per Lernmodell aussortiert, Bild-Budget 11
-2026-12-01 11:05:22 UTC Ausgeschlossen 11043954827: Flecken / Löcher
-2026-12-01 11:05:29 UTC Bildprüfung 11043991353: unlesbare Antwort:  (stop=max_tokens)
-2026-12-01 11:05:32 UTC Ausgeschlossen 11043976636: V-Ausschnitt
-2026-12-01 11:05:36 UTC Ausgeschlossen 11043986250: V-Ausschnitt
-2026-12-01 11:05:36 UTC Suche „Juicy Couture“
-2026-12-01 11:05:36 UTC Juicy Couture: noch keine Beispiele
-2026-12-01 11:05:36 UTC Suche fertig: 0 neue Deals (2 Suchen)
+2026-12-01 11:09:46 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 11:09:46 UTC Keine Suche fällig
