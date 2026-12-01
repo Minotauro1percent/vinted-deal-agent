@@ -1,2 +1,8 @@
-2026-12-01 11:36:36 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 11:36:37 UTC Keine Suche fällig
+2026-12-01 11:40:50 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 11:40:50 UTC Suche „RalphLauren“
+2026-12-01 11:40:59 UTC RalphLauren: 14 neu, 7 in der Vorauswahl (Schwelle 0.50), 4 per Lernmodell aussortiert, Bild-Budget 11
+2026-12-01 11:41:09 UTC Bildprüfung 11044126734: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 11:41:15 UTC Bildprüfung 11044348097: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 11:41:15 UTC Suche „Juicy Couture“
+2026-12-01 11:41:15 UTC Juicy Couture: noch keine Beispiele
+2026-12-01 11:41:15 UTC Suche fertig: 0 neue Deals (2 Suchen)
