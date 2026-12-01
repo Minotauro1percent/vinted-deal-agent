@@ -1,2 +1,10 @@
-2026-12-01 21:55:55 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 21:55:55 UTC Keine Suche fällig
+2026-12-01 22:00:07 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 22:00:07 UTC Nachtmodus: 3 Suche(n), noch 1 Artikel in dieser Stunde
+2026-12-01 22:00:07 UTC Suche „RalphLauren“
+2026-12-01 22:00:15 UTC RalphLauren: 16 neu, 8 in der Vorauswahl (Schwelle 0.50), 1 per Lernmodell aussortiert, Bild-Budget 46
+2026-12-01 22:00:18 UTC Ausgeschlossen 11052368356: Flecken / Löcher
+2026-12-01 22:00:25 UTC Ausgeschlossen 11052355642: V-Ausschnitt
+2026-12-01 22:00:35 UTC Bildprüfung 11052382464: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 22:00:44 UTC Bildprüfung ok 11052418511 (85: )
+2026-12-01 22:00:44 UTC Nachtmodus: Limit für diese Stunde erreicht – restliche Suchen in der nächsten Stunde
+2026-12-01 22:00:44 UTC Suche fertig: 1 neue Deals (3 Suchen)
