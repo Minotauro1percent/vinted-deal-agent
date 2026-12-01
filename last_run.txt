@@ -1,2 +1,21 @@
-2026-12-01 09:10:30 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 09:10:30 UTC Keine Suche fällig
+2026-12-01 09:14:43 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 09:14:43 UTC Suche „RalphLauren“
+2026-12-01 09:14:53 UTC RalphLauren: 37 neu, 31 in der Vorauswahl (Schwelle 0.50), 2 per Lernmodell aussortiert, Bild-Budget 10
+2026-12-01 09:14:59 UTC Bildprüfung 11042138143: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:15:05 UTC Bildprüfung 11042441224: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:15:11 UTC Bildprüfung 11042284285: unlesbare Antwort: {"merkmal": "Zopfstrick-Pullover", "hat_merkmal": (stop=max_tokens)
+2026-12-01 09:15:18 UTC Bildprüfung 11042768229: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:15:27 UTC Ausgeschlossen 11042781866: V-Ausschnitt
+2026-12-01 09:15:32 UTC Bildprüfung 11042785771: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:15:36 UTC Ausgeschlossen 11042778378: V-Ausschnitt
+2026-12-01 09:15:45 UTC Ausgeschlossen 11042482528: V-Ausschnitt
+2026-12-01 09:15:51 UTC Bildprüfung 11042301220: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:15:57 UTC Bildprüfung 11042118677: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:16:03 UTC Bildprüfung 11042195479: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:16:07 UTC Ausgeschlossen 11042550210: V-Ausschnitt
+2026-12-01 09:16:21 UTC Bildprüfung verwirft 11042387739 (12: )
+2026-12-01 09:16:29 UTC Bildprüfung 11042914141: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 09:16:29 UTC RalphLauren: Bild-Budget dieses Laufs aufgebraucht – Rest im nächsten Lauf
+2026-12-01 09:16:29 UTC Suche „Juicy Couture“
+2026-12-01 09:16:29 UTC Juicy Couture: noch keine Beispiele
+2026-12-01 09:16:29 UTC Suche fertig: 0 neue Deals (2 Suchen)
