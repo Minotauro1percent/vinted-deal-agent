@@ -2952,15 +2952,6 @@
     "updated": 1796148820,
     "vlog": [
       {
-        "id": "10680354156",
-        "t": [
-          "martina"
-        ],
-        "c": "Herren Sweater",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10680403085",
         "t": [
           "arancione",
@@ -14727,6 +14718,18 @@
           "s36"
         ],
         "c": "Damen Strickpullover",
+        "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11049432549",
+        "t": [
+          "lauren",
+          "polo",
+          "pull",
+          "ralph"
+        ],
+        "c": "Herren Sweater",
         "ok": false,
         "w": 1
       }
