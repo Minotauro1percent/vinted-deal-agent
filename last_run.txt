@@ -1,2 +1,22 @@
-2026-12-01 18:32:34 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 18:32:34 UTC Keine Suche fällig
+2026-12-01 18:36:48 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 18:36:49 UTC Suche „RalphLauren“
+2026-12-01 18:36:57 UTC RalphLauren: 60 neu, 32 in der Vorauswahl (Schwelle 0.50), 11 per Lernmodell aussortiert, Bild-Budget 17
+2026-12-01 18:37:00 UTC Ausgeschlossen 11042595248: V-Ausschnitt
+2026-12-01 18:37:08 UTC Bildprüfung 11049678595: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:37:13 UTC Bildprüfung 11049579747: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:37:17 UTC Ausgeschlossen 11049636189: V-Ausschnitt
+2026-12-01 18:37:20 UTC Ausgeschlossen 11049614169: Flecken / Löcher
+2026-12-01 18:37:26 UTC Bildprüfung 11049616275: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:37:35 UTC Bildprüfung 11049646948: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:37:42 UTC Ausgeschlossen 11049602668: Flecken / Löcher
+2026-12-01 18:37:49 UTC Bildprüfung 11049674974: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:37:55 UTC Bildprüfung 11049670152: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:38:01 UTC Bildprüfung 11049658887: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:38:07 UTC Bildprüfung 11049705380: unlesbare Antwort: {"merkmal": "Zopfstrick-Muster", "hat_merkm (stop=max_tokens)
+2026-12-01 18:38:10 UTC Ausgeschlossen 11049692465: V-Ausschnitt
+2026-12-01 18:38:16 UTC Bildprüfung 11049671074: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:38:19 UTC Ausgeschlossen 11049617533: Flecken / Löcher
+2026-12-01 18:38:28 UTC Bildprüfung 11049681599: unlesbare Antwort:  (stop=max_tokens)
+2026-12-01 18:38:32 UTC Suche „Juicy Couture“
+2026-12-01 18:38:32 UTC Juicy Couture: noch keine Beispiele
+2026-12-01 18:38:32 UTC Suche fertig: 0 neue Deals (2 Suchen)
