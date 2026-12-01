@@ -2952,18 +2952,6 @@
     "updated": 1796143807,
     "vlog": [
       {
-        "id": "10680055387",
-        "t": [
-          "lauren",
-          "pull",
-          "ralph",
-          "s22"
-        ],
-        "c": "Damen Strickpullover",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10680112459",
         "t": [
           "ralph",
@@ -14721,6 +14709,24 @@
         ],
         "c": "Damen Strickpullover",
         "ok": true,
+        "w": 1
+      },
+      {
+        "id": "11047915598",
+        "t": [
+          "active",
+          "dans",
+          "dressing",
+          "femme",
+          "jaune",
+          "lauren",
+          "mon",
+          "pull",
+          "ralph",
+          "reduction"
+        ],
+        "c": "Damen Strickpullover",
+        "ok": false,
         "w": 1
       }
     ]
