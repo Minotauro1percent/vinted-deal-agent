@@ -2952,51 +2952,6 @@
     "updated": 1796155005,
     "vlog": [
       {
-        "id": "10680586915",
-        "t": [
-          "blu",
-          "chiaro",
-          "lauren",
-          "maglione",
-          "polo",
-          "ralph"
-        ],
-        "c": "Herren Pullover mit Rundhalsausschnitt",
-        "ok": false,
-        "w": 1
-      },
-      {
-        "id": "10680605026",
-        "t": [
-          "brode",
-          "celebre",
-          "chic",
-          "col",
-          "cotelees",
-          "details",
-          "finitions",
-          "gris",
-          "joli",
-          "lauren",
-          "logo",
-          "longues",
-          "marque",
-          "noir",
-          "partait",
-          "poitrine",
-          "polo",
-          "pony",
-          "preppy",
-          "pull",
-          "ralph",
-          "rond",
-          "streetwear"
-        ],
-        "c": "Herren Pullover mit Rundhalsausschnitt",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10680768242",
         "t": [
           "lauren",
@@ -14687,6 +14642,33 @@
           "semplice",
           "ultime",
           "verde"
+        ],
+        "c": "Herren Pullover mit Rundhalsausschnitt",
+        "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11050930095",
+        "t": [
+          "aber",
+          "eher",
+          "fallt",
+          "guter",
+          "klein",
+          "lauren",
+          "pullover",
+          "ralph"
+        ],
+        "c": "",
+        "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11049701053",
+        "t": [
+          "beige",
+          "halle",
+          "pull"
         ],
         "c": "Herren Pullover mit Rundhalsausschnitt",
         "ok": false,
