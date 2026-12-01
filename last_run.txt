@@ -1,7 +1,2 @@
-2026-12-01 05:04:37 UTC Telegram: 0 neue Nachricht(en)
-2026-12-01 05:04:37 UTC Suche „RalphLauren“
-2026-12-01 05:04:46 UTC RalphLauren: 37 neu, 37 in der Vorauswahl (Schwelle 0.50), 2 per Lernmodell aussortiert, Bild-Budget 8
-2026-12-01 05:04:49 UTC Bildprüfung fehlgeschlagen: Claude-API 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011ChaRUADdMXMFjgBBrDdag"}
-2026-12-01 05:04:49 UTC Suche „Juicy Couture“
-2026-12-01 05:04:49 UTC Juicy Couture: noch keine Beispiele
-2026-12-01 05:04:49 UTC Suche fertig: 0 neue Deals (2 Suchen)
+2026-12-01 05:09:01 UTC Telegram: 0 neue Nachricht(en)
+2026-12-01 05:09:01 UTC Keine Suche fällig
