@@ -2952,58 +2952,6 @@
     "updated": 1796130348,
     "vlog": [
       {
-        "id": "10679421282",
-        "t": [
-          "48h",
-          "aesthetic",
-          "avez",
-          "besoin",
-          "bouloches",
-          "col",
-          "detaillees",
-          "dues",
-          "envoyer",
-          "exactes",
-          "general",
-          "hommes",
-          "lauren",
-          "legeres",
-          "lilas",
-          "logo",
-          "maille",
-          "message",
-          "normale",
-          "oldmoney",
-          "orange",
-          "plat",
-          "polo",
-          "poloralphlauren",
-          "preppy",
-          "prises",
-          "pull",
-          "pullhomme",
-          "questions",
-          "ralph",
-          "ralphlauren",
-          "ralphlaurenvintage",
-          "rond",
-          "rouge",
-          "signaler",
-          "streetwear",
-          "supplementaires",
-          "taillem",
-          "totale",
-          "unisexe",
-          "usure",
-          "violet",
-          "vous",
-          "y2k"
-        ],
-        "c": "Herren Pullover mit Rundhalsausschnitt",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10648853297",
         "t": [
           "lauren",
@@ -14670,6 +14618,18 @@
       {
         "id": "11044141555",
         "t": [
+          "lauren",
+          "pull",
+          "ralph"
+        ],
+        "c": "Herren Sweater",
+        "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11045162841",
+        "t": [
+          "homme",
           "lauren",
           "pull",
           "ralph"
