@@ -2952,18 +2952,6 @@
     "updated": 1796134778,
     "vlog": [
       {
-        "id": "10679759993",
-        "t": [
-          "lauren",
-          "pull",
-          "ralph",
-          "s22"
-        ],
-        "c": "Damen Strickpullover",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10679822415",
         "t": [
           "donna",
@@ -14689,6 +14677,18 @@
           "wunderschoner",
           "zeitloser",
           "zopfmuster"
+        ],
+        "c": "Damen Strickpullover",
+        "ok": true,
+        "w": 1
+      },
+      {
+        "id": "11046250964",
+        "t": [
+          "aderente",
+          "maglione",
+          "trecce",
+          "veste"
         ],
         "c": "Damen Strickpullover",
         "ok": true,
