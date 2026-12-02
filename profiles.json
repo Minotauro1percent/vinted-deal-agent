@@ -2952,17 +2952,6 @@
     "updated": 1796217814,
     "vlog": [
       {
-        "id": "10681779456",
-        "t": [
-          "lauren",
-          "pull",
-          "ralph"
-        ],
-        "c": "Herren Sweater",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10681619346",
         "t": [
           "biete",
@@ -14715,6 +14704,31 @@
         ],
         "c": "Herren Sweater",
         "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11058508895",
+        "t": [
+          "brode",
+          "clair",
+          "coloris",
+          "lauren",
+          "maille",
+          "marque",
+          "menthe",
+          "petit",
+          "poitrine",
+          "poney",
+          "pull",
+          "ralph",
+          "rouge",
+          "torsade",
+          "torsadee",
+          "turquoise",
+          "vert"
+        ],
+        "c": "Damen Strickpullover",
+        "ok": true,
         "w": 1
       }
     ]
