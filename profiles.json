@@ -2952,17 +2952,6 @@
     "updated": 1796199092,
     "vlog": [
       {
-        "id": "10681443937",
-        "t": [
-          "cotone",
-          "golf",
-          "pullover"
-        ],
-        "c": "Herren Pullover mit Rundhalsausschnitt",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10681293870",
         "t": [
           "donc",
@@ -14674,6 +14663,17 @@
         ],
         "c": "Damen Strickpullover",
         "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11055404910",
+        "t": [
+          "lauren",
+          "pull",
+          "ralph"
+        ],
+        "c": "Damen Strickpullover",
+        "ok": true,
         "w": 1
       }
     ]
