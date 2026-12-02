@@ -2952,25 +2952,6 @@
     "updated": 1796205794,
     "vlog": [
       {
-        "id": "10681293870",
-        "t": [
-          "donc",
-          "grand",
-          "lauren",
-          "logo",
-          "mais",
-          "noir",
-          "plutot",
-          "pull",
-          "ralph",
-          "ralphlauren",
-          "rouge"
-        ],
-        "c": "Herren Sweater",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10681510588",
         "t": [
           "altre",
@@ -14674,6 +14655,44 @@
         ],
         "c": "Damen Strickpullover",
         "ok": true,
+        "w": 1
+      },
+      {
+        "id": "11056320908",
+        "t": [
+          "apporter",
+          "associer",
+          "belles",
+          "col",
+          "coloree",
+          "cotelees",
+          "coton",
+          "coupe",
+          "dans",
+          "facile",
+          "femme",
+          "finitions",
+          "fuchsia",
+          "ideale",
+          "joli",
+          "lauren",
+          "maille",
+          "marque",
+          "matiere",
+          "niveau",
+          "piece",
+          "poignets",
+          "presente",
+          "pull",
+          "ralph",
+          "rond",
+          "rose",
+          "torsadee",
+          "touche",
+          "viscose"
+        ],
+        "c": "Damen Strickpullover",
+        "ok": false,
         "w": 1
       }
     ]
