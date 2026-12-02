@@ -1,9 +1,2 @@
-2026-12-02 13:37:00 UTC Telegram: 0 neue Nachricht(en)
-2026-12-02 13:37:01 UTC Suche „RalphLauren“
-2026-12-02 13:37:10 UTC RalphLauren: 29 neu, 10 in der Vorauswahl (Schwelle 0.50), 5 per Lernmodell aussortiert, Bild-Budget 11
-2026-12-02 13:37:13 UTC Ausgeschlossen 11058663106: V-Ausschnitt
-2026-12-02 13:37:21 UTC Details übersprungen (11058671491): HTTP 404 für https://www.vinted.at/items/11058671491-maglione-ralph-lauren
-2026-12-02 13:37:27 UTC Bildprüfung 11058662718: unlesbare Antwort: ```json {"merkmal": "Zopfstrick-Rundhals-Pullover", "hat_merkmal": true (stop=max_tokens)
-2026-12-02 13:37:27 UTC Suche „Juicy Couture“
-2026-12-02 13:37:27 UTC Juicy Couture: noch keine Beispiele
-2026-12-02 13:37:27 UTC Suche fertig: 0 neue Deals (2 Suchen)
+2026-12-02 13:41:39 UTC Telegram: 0 neue Nachricht(en)
+2026-12-02 13:41:39 UTC Keine Suche fällig
