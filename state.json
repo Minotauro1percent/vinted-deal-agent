@@ -20032,7 +20032,7 @@
     "ralphlauren": 1796203073,
     "juicy-couture-2": 1796203073
   },
-  "last_search": 1796203073,
+  "last_search": 1796203597,
   "force_all_done": 1793569094,
   "force_done": {
     "polo-ralph-lauren-zopfstrick-pullover": 1792525027,
@@ -20045,9 +20045,9 @@
     "juicy-couture": 1792525027,
     "ralphlauren": 1793569094
   },
-  "blocked_notified": false,
+  "blocked_notified": true,
   "stats": {
-    "searches": 4135,
+    "searches": 4136,
     "deals": 2489,
     "last_deals": 0
   },
