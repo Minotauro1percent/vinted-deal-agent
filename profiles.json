@@ -2952,26 +2952,6 @@
     "updated": 1796207441,
     "vlog": [
       {
-        "id": "10681510588",
-        "t": [
-          "altre",
-          "anni",
-          "assn",
-          "contattatemi",
-          "difetti",
-          "grigio",
-          "immediata",
-          "informazioni",
-          "maglione",
-          "poli",
-          "polo",
-          "zero"
-        ],
-        "c": "Herren Pullover mit Rundhalsausschnitt",
-        "ok": false,
-        "w": 1
-      },
-      {
         "id": "10681487205",
         "t": [
           "aderente",
@@ -14692,6 +14672,32 @@
           "viscose"
         ],
         "c": "Damen Strickpullover",
+        "ok": false,
+        "w": 1
+      },
+      {
+        "id": "11056609185",
+        "t": [
+          "lauren",
+          "modehomme",
+          "oldmoney",
+          "polo",
+          "poloralphlauren",
+          "polovintage",
+          "pull",
+          "pullhomme",
+          "pullnoir",
+          "pullpolo",
+          "ralph",
+          "ralphlauren",
+          "ralphlaurenvintage",
+          "streetwear",
+          "stylepreppy",
+          "sweathomme",
+          "vintedfrance",
+          "vintedhomme"
+        ],
+        "c": "Herren Sweater",
         "ok": false,
         "w": 1
       }
