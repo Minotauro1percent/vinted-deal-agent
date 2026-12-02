@@ -1,11 +1,2 @@
-2026-12-02 13:18:42 UTC Telegram: 0 neue Nachricht(en)
-2026-12-02 13:18:42 UTC Suche „RalphLauren“
-2026-12-02 13:18:52 UTC RalphLauren: 21 neu, 11 in der Vorauswahl (Schwelle 0.50), 5 per Lernmodell aussortiert, Bild-Budget 11
-2026-12-02 13:18:58 UTC Bildprüfung 11058184126: unlesbare Antwort:  (stop=max_tokens)
-2026-12-02 13:19:01 UTC Ausgeschlossen 11058407082: Kinder
-2026-12-02 13:19:07 UTC Bildprüfung ok 11058407593 (92: )
-2026-12-02 13:19:14 UTC Bildprüfung 11058412675: unlesbare Antwort:  (stop=max_tokens)
-2026-12-02 13:19:23 UTC Bildprüfung verwirft 11058410860 (5: ohne Zopfmuster-Strick: Glatter Sweatshirt-Stoff ohne Zopfmuster, kein sichtbare)
-2026-12-02 13:19:23 UTC Suche „Juicy Couture“
-2026-12-02 13:19:23 UTC Juicy Couture: noch keine Beispiele
-2026-12-02 13:19:23 UTC Suche fertig: 1 neue Deals (2 Suchen)
+2026-12-02 13:23:34 UTC Telegram: 0 neue Nachricht(en)
+2026-12-02 13:23:34 UTC Keine Suche fällig
