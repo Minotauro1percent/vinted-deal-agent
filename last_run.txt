@@ -1,2 +1,9 @@
-2026-12-06 21:58:32 UTC Telegram: 0 neue Nachricht(en)
-2026-12-06 21:58:32 UTC Keine Suche fällig
+2026-12-06 22:02:49 UTC Telegram: 0 neue Nachricht(en)
+2026-12-06 22:02:50 UTC Nachtmodus: 3 Suche(n), noch 1 Artikel in dieser Stunde
+2026-12-06 22:02:50 UTC Suche „RalphLauren“
+2026-12-06 22:02:59 UTC RalphLauren: 0 neu, 0 in der Vorauswahl (Schwelle 0.50), Bild-Budget 160
+2026-12-06 22:02:59 UTC Suche „Juicy Couture“
+2026-12-06 22:02:59 UTC Juicy Couture: noch keine Beispiele
+2026-12-06 22:02:59 UTC Suche „Xiaomi 17“
+2026-12-06 22:03:04 UTC Xiaomi 17: 0 neue Kandidaten
+2026-12-06 22:03:04 UTC Suche fertig: 0 neue Deals (3 Suchen)
