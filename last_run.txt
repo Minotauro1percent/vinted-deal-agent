@@ -1,8 +1,9 @@
-2026-12-08 21:56:39 UTC Telegram: 0 neue Nachricht(en)
-2026-12-08 21:56:39 UTC Suche „Xiaomi 17“
-2026-12-08 21:56:43 UTC Xiaomi 17: 0 neue Kandidaten
-2026-12-08 21:56:43 UTC Suche „RalphLauren“
-2026-12-08 21:56:53 UTC RalphLauren: 0 neu, 0 in der Vorauswahl (Schwelle 0.50), Bild-Budget 134
-2026-12-08 21:56:53 UTC Suche „Juicy Couture“
-2026-12-08 21:56:53 UTC Juicy Couture: noch keine Beispiele
-2026-12-08 21:56:53 UTC Suche fertig: 0 neue Deals (3 Suchen)
+2026-12-08 22:01:08 UTC Telegram: 0 neue Nachricht(en)
+2026-12-08 22:01:08 UTC Nachtmodus: 3 Suche(n), noch 1 Artikel in dieser Stunde
+2026-12-08 22:01:08 UTC Suche „RalphLauren“
+2026-12-08 22:01:18 UTC RalphLauren: 0 neu, 0 in der Vorauswahl (Schwelle 0.50), Bild-Budget 160
+2026-12-08 22:01:18 UTC Suche „Juicy Couture“
+2026-12-08 22:01:18 UTC Juicy Couture: noch keine Beispiele
+2026-12-08 22:01:18 UTC Suche „Xiaomi 17“
+2026-12-08 22:01:23 UTC Xiaomi 17: 0 neue Kandidaten
+2026-12-08 22:01:23 UTC Suche fertig: 0 neue Deals (3 Suchen)
