@@ -1,4 +1,2 @@
-2026-12-18 14:34:12 UTC Telegram: 2 neue Nachricht(en)
-2026-12-18 14:34:12 UTC Befehl /stop []
-2026-12-18 14:34:13 UTC Befehl /stop []
-2026-12-18 14:34:13 UTC Pausiert
+2026-12-18 14:38:31 UTC Telegram: 0 neue Nachricht(en)
+2026-12-18 14:38:31 UTC Pausiert
