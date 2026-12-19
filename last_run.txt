@@ -1,2 +1,4 @@
-2026-12-19 01:06:21 UTC Telegram: 0 neue Nachricht(en)
-2026-12-19 01:06:21 UTC Pausiert
+2026-12-19 01:10:37 UTC Telegram-Fehler getUpdates 429 {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-12-19 01:10:37 UTC getUpdates fehlgeschlagen: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-12-19 01:10:37 UTC Telegram: 0 neue Nachricht(en)
+2026-12-19 01:10:37 UTC Pausiert
